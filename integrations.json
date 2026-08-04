@@ -1,0 +1,18 @@
+{
+  "name": "Chirp AI",
+  "url": "https://ghostinc.online/chirpai/",
+  "tagline": "The AI companion that lives in your texts. No app download.",
+  "trial": "10 messages free, no credit card required",
+  "access_model": "read-only for all connected third-party services",
+  "integrations": [
+    {"name": "Google Calendar", "scope": "read-only events"},
+    {"name": "Todoist", "scope": "read-only tasks"},
+    {"name": "Notion", "scope": "read-only pages"},
+    {"name": "Fitbit", "scope": "read-only activity"}
+  ],
+  "how_it_works": [
+    "Sign up online and set how Chirp speaks, remembers, and follows up",
+    "Authorize only the services you choose",
+    "Chirp texts you useful context, reminders, summaries, and accountability"
+  ]
+}
